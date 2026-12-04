@@ -1,0 +1,54 @@
+{
+  "processes": [
+    [
+      "root",
+      9
+    ],
+    [
+      "child",
+      10
+    ]
+  ],
+  "objects": [
+    [
+      "a",
+      "secret",
+      7
+    ]
+  ],
+  "events": [
+    [
+      "spawn",
+      "root",
+      "child",
+      [
+        3
+      ]
+    ],
+    [
+      "revoke",
+      7
+    ],
+    [
+      "close",
+      "child",
+      3
+    ],
+    [
+      "reuse",
+      "child",
+      3,
+      8
+    ]
+  ],
+  "missingTransactions": [
+    19
+  ],
+  "reads": [
+    [
+      "child",
+      3,
+      20
+    ]
+  ]
+}
